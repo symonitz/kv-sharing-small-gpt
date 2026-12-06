@@ -1,6 +1,6 @@
 # Sharing keys and values across layers in a small GPT
 
-Code and logs for the post "I bet sharing keys and values across layers would hurt my small GPT. It didn't" (link to come).
+Code and logs for the post ["I bet sharing keys and values across layers would hurt my small GPT. It didn't"](https://orsymonitz.com/blog/sharing-keys-and-values-across-layers/).
 
 DeepSeek-V4.1 lets most of its layers borrow the long-range keys and values that another layer built. This repo
 tries the simplest version of that idea on a 6-layer GPT, on a MacBook. A borrowing layer reads an earlier layer's
