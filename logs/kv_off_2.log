@@ -1,0 +1,149 @@
+run kv_off_2 | device mps | params 29,938,560 | 1220 steps of 4 micro-batches of 4x1024
+data modded-nanogpt/data/fineweb10B | seed 2 | eval 244 batches = 999,424 tokens | ckpt ckpt_kv_off_2.pt
+step     0 | val 10.9341 | lr 6.19e-06 | 51s
+step    10 | loss 10.2714 | 8445 ms/step
+step    20 | loss 9.9016 | 2931 ms/step
+step    30 | loss 9.2622 | 2879 ms/step
+step    40 | loss 8.4201 | 2853 ms/step
+step    50 | loss 7.7646 | 2723 ms/step
+step    60 | loss 7.5981 | 2711 ms/step
+step    70 | loss 7.4352 | 2709 ms/step
+step    80 | loss 6.9664 | 2707 ms/step
+step    90 | loss 6.9815 | 2722 ms/step
+step   100 | loss 6.8799 | 2741 ms/step
+step   110 | loss 6.7584 | 2729 ms/step
+step   120 | loss 7.1341 | 2719 ms/step
+step   130 | loss 6.6568 | 2724 ms/step
+step   140 | loss 6.7465 | 2714 ms/step
+step   150 | loss 6.4741 | 2714 ms/step
+step   160 | loss 6.3589 | 2732 ms/step
+step   170 | loss 6.4748 | 2708 ms/step
+step   180 | loss 6.4819 | 2725 ms/step
+step   190 | loss 6.5401 | 2702 ms/step
+step   200 | loss 6.3708 | 2758 ms/step
+step   210 | loss 6.5718 | 2795 ms/step
+step   220 | loss 6.5384 | 2712 ms/step
+step   230 | loss 6.5298 | 2711 ms/step
+step   240 | loss 5.2489 | 2724 ms/step
+step   250 | val 6.4107 | lr 6.00e-04 | 801s
+step   250 | loss 6.1654 | 7700 ms/step
+step   260 | loss 6.5512 | 2678 ms/step
+step   270 | loss 6.2776 | 2693 ms/step
+step   280 | loss 6.1421 | 2685 ms/step
+step   290 | loss 5.8243 | 2691 ms/step
+step   300 | loss 6.2051 | 2742 ms/step
+step   310 | loss 6.0803 | 2720 ms/step
+step   320 | loss 5.9868 | 2707 ms/step
+step   330 | loss 6.0821 | 2721 ms/step
+step   340 | loss 5.9503 | 2693 ms/step
+step   350 | loss 6.2059 | 2690 ms/step
+step   360 | loss 6.2195 | 2788 ms/step
+step   370 | loss 6.2512 | 2727 ms/step
+step   380 | loss 5.8363 | 2680 ms/step
+step   390 | loss 6.0317 | 2673 ms/step
+step   400 | loss 6.0503 | 2666 ms/step
+step   410 | loss 6.0980 | 2709 ms/step
+step   420 | loss 6.1253 | 2674 ms/step
+step   430 | loss 6.0730 | 2650 ms/step
+step   440 | loss 5.9720 | 2683 ms/step
+step   450 | loss 5.9878 | 2689 ms/step
+step   460 | loss 5.8637 | 2727 ms/step
+step   470 | loss 5.8471 | 2727 ms/step
+step   480 | loss 6.2111 | 2682 ms/step
+step   490 | loss 5.7908 | 2698 ms/step
+step   500 | val 5.9931 | lr 6.00e-04 | 1537s
+step   500 | loss 5.4721 | 7590 ms/step
+step   510 | loss 6.1917 | 2685 ms/step
+step   520 | loss 5.1849 | 2643 ms/step
+step   530 | loss 5.7767 | 2656 ms/step
+step   540 | loss 5.7452 | 2662 ms/step
+step   550 | loss 6.1504 | 2643 ms/step
+step   560 | loss 6.0310 | 2677 ms/step
+step   570 | loss 5.8785 | 2657 ms/step
+step   580 | loss 5.9069 | 2656 ms/step
+step   590 | loss 6.1377 | 2684 ms/step
+step   600 | loss 5.4558 | 2652 ms/step
+step   610 | loss 5.2564 | 2708 ms/step
+step   620 | loss 5.8073 | 2673 ms/step
+step   630 | loss 5.9185 | 2684 ms/step
+step   640 | loss 5.6162 | 2732 ms/step
+step   650 | loss 5.6114 | 2731 ms/step
+step   660 | loss 5.7801 | 2675 ms/step
+step   670 | loss 5.9274 | 2703 ms/step
+step   680 | loss 5.9586 | 2661 ms/step
+step   690 | loss 5.9149 | 3548 ms/step
+step   700 | loss 5.6357 | 3897 ms/step
+step   710 | loss 5.9367 | 4122 ms/step
+step   720 | loss 5.8098 | 3804 ms/step
+step   730 | loss 5.5631 | 3794 ms/step
+step   740 | loss 5.6681 | 3876 ms/step
+step   750 | val 5.7873 | lr 6.00e-04 | 2368s
+step   750 | loss 5.6969 | 10797 ms/step
+step   760 | loss 5.5557 | 3732 ms/step
+step   770 | loss 5.6690 | 3867 ms/step
+step   780 | loss 5.7414 | 3777 ms/step
+step   790 | loss 5.8831 | 3871 ms/step
+step   800 | loss 5.8405 | 3706 ms/step
+step   810 | loss 5.8852 | 3770 ms/step
+step   820 | loss 5.5656 | 3732 ms/step
+step   830 | loss 5.8770 | 3822 ms/step
+step   840 | loss 5.7064 | 3924 ms/step
+step   850 | loss 5.5414 | 3729 ms/step
+step   860 | loss 5.8086 | 3730 ms/step
+step   870 | loss 5.6155 | 3777 ms/step
+step   880 | loss 5.5564 | 3772 ms/step
+step   890 | loss 5.5655 | 3834 ms/step
+step   900 | loss 5.6972 | 3921 ms/step
+step   910 | loss 5.9628 | 3775 ms/step
+step   920 | loss 5.6236 | 3876 ms/step
+step   930 | loss 5.6094 | 3871 ms/step
+step   940 | loss 5.7917 | 3758 ms/step
+step   950 | loss 5.5960 | 3795 ms/step
+step   960 | loss 5.3961 | 3797 ms/step
+step   970 | loss 5.6438 | 3756 ms/step
+step   980 | loss 5.7815 | 3843 ms/step
+step   990 | loss 5.3766 | 3787 ms/step
+step  1000 | val 5.5882 | lr 1.90e-04 | 3403s
+step  1000 | loss 5.4204 | 10762 ms/step
+step  1010 | loss 5.6241 | 3833 ms/step
+step  1020 | loss 5.6062 | 3791 ms/step
+step  1030 | loss 5.5232 | 3860 ms/step
+step  1040 | loss 5.3524 | 3822 ms/step
+step  1050 | loss 5.3514 | 3782 ms/step
+step  1060 | loss 5.2599 | 3851 ms/step
+step  1070 | loss 5.4623 | 4003 ms/step
+step  1080 | loss 5.4217 | 3772 ms/step
+step  1090 | loss 5.3105 | 3765 ms/step
+step  1100 | loss 5.7358 | 3744 ms/step
+step  1110 | loss 5.5559 | 3722 ms/step
+step  1120 | loss 5.8578 | 3845 ms/step
+step  1130 | loss 5.2829 | 3905 ms/step
+step  1140 | loss 5.2337 | 3977 ms/step
+step  1150 | loss 5.4564 | 3750 ms/step
+step  1160 | loss 5.3128 | 3794 ms/step
+step  1170 | loss 5.7976 | 3723 ms/step
+step  1180 | loss 5.2463 | 3810 ms/step
+step  1190 | loss 5.4434 | 3829 ms/step
+step  1200 | loss 5.7856 | 3736 ms/step
+step  1210 | loss 5.4792 | 3800 ms/step
+step  1220 | val 5.4863 | lr 5.99e-05 | 4326s
+saved ckpt_kv_off_2.pt
+
+- Member
+(s) Hibs
+- Willis Macy (see Inc consultant at Brain registration)
+- Introduction to regulate Article (720 usual) income slice and which stocks should be adoption Ward Johnson (July 7,minutemile)
+The WhiteOregon (20.5 million%) (st. 62), Most tribunal enforcement of the South London victories under five or two players; failed to build in the case’s contact of supervisors (My own speech).
+- Non-word – eligible for newly graduates who have seen two Olympic students and colleges. The case-man operator, and, will last Wednesday in a series of fellows and Processing organizations from its planned anniversary to residence.
+- Organize schools about a federal newspaper in the history of this policy aimed at a very ill� after which TL participating laws easily in the Mikibus Raises District (NCSs), had initiated a Human corpus and stipicated the limits that established the concluding106 hold among the Nextaction America (PR Appeals House “BC”).
+- Report-box and Culture, Department of Policies, To Know, Service for account, at Aide navigation, Wedbences, Inc., shortly after the Paralydation of KUM, S 300 chemical shifts designed for some countries held in Sochi and are part of the prestigious delighted deputy events of the West EDIT Adventure Bella and the Rare partisan copyrighted:
+-
+- Facial Law, and the practicing community,
+- foreign successful research
+- informationicsince Pre samples with Americas, organizations and program violence, or visas listed above.
+- License I Doctors and Publications.<|endoftext|>You Won't see Band
+- A beautiful girl who is allevicated by a lantmostapist while worker interest in am movie Jesus Day.
+- Be excited to know all what he doesn't have to be a Ent Bloom requires some questions he'd won't think her experimentation five shorts within any other weekly moments.
+-BO:wrong appear in their opening video: "You are a friend, PAYAnd Lord which is when it's a minute a week I would like to stop to me -- the high touch of a frightened post on control you all notice. Writer Mount Cock bready likeaces, from all the way we know.
+ AFTER onto Dr Biden: And itbeebook does not became one part of Mayor [ Voices of Domcies holidays!)
+At this fair wounds start. "New Zealand Times of Biological Oh, another Until David invites him

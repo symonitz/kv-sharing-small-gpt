@@ -1,0 +1,11 @@
+# Data: downloaded, see README.md
+data/
+
+# Checkpoints
+*.pt
+
+# Caches and editor files
+__pycache__/
+.venv/
+.idea/
+.DS_Store

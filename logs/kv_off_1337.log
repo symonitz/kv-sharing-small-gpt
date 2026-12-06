@@ -1,0 +1,141 @@
+run kv_off_1337 | device mps | params 29,938,560 | 1220 steps of 4 micro-batches of 4x1024
+data modded-nanogpt/data/fineweb10B | seed 1337 | eval 244 batches = 999,424 tokens | ckpt ckpt_kv_off_1337.pt
+step     0 | val 10.8702 | lr 6.19e-06 | 69s
+step    10 | loss 10.2338 | 10973 ms/step
+step    20 | loss 9.8808 | 3747 ms/step
+step    30 | loss 9.2414 | 3890 ms/step
+step    40 | loss 8.3990 | 3767 ms/step
+step    50 | loss 7.7479 | 3772 ms/step
+step    60 | loss 7.5942 | 3771 ms/step
+step    70 | loss 7.4501 | 3751 ms/step
+step    80 | loss 6.9440 | 3788 ms/step
+step    90 | loss 6.9784 | 3697 ms/step
+step   100 | loss 6.8746 | 3758 ms/step
+step   110 | loss 6.7491 | 3871 ms/step
+step   120 | loss 7.1293 | 3705 ms/step
+step   130 | loss 6.6509 | 3755 ms/step
+step   140 | loss 6.7378 | 3808 ms/step
+step   150 | loss 6.4505 | 3729 ms/step
+step   160 | loss 6.3486 | 3734 ms/step
+step   170 | loss 6.4640 | 3724 ms/step
+step   180 | loss 6.4671 | 3912 ms/step
+step   190 | loss 6.5144 | 3760 ms/step
+step   200 | loss 6.3397 | 3700 ms/step
+step   210 | loss 6.5372 | 3777 ms/step
+step   220 | loss 6.5296 | 3789 ms/step
+step   230 | loss 6.5130 | 3849 ms/step
+step   240 | loss 5.2344 | 3767 ms/step
+step   250 | val 6.3856 | lr 6.00e-04 | 1097s
+step   250 | loss 6.1392 | 10673 ms/step
+step   260 | loss 6.5199 | 3691 ms/step
+step   270 | loss 6.2613 | 3766 ms/step
+step   280 | loss 6.1238 | 3783 ms/step
+step   290 | loss 5.8128 | 3694 ms/step
+step   300 | loss 6.1880 | 3695 ms/step
+step   310 | loss 6.0567 | 3757 ms/step
+step   320 | loss 5.9634 | 3781 ms/step
+step   330 | loss 6.0574 | 3705 ms/step
+step   340 | loss 5.9328 | 3692 ms/step
+step   350 | loss 6.1934 | 3761 ms/step
+step   360 | loss 6.1888 | 3714 ms/step
+step   370 | loss 6.2274 | 3691 ms/step
+step   380 | loss 5.8065 | 3756 ms/step
+step   390 | loss 6.0121 | 3726 ms/step
+step   400 | loss 6.0214 | 3855 ms/step
+step   410 | loss 6.0695 | 3775 ms/step
+step   420 | loss 6.1110 | 3752 ms/step
+step   430 | loss 6.0574 | 3732 ms/step
+step   440 | loss 5.9563 | 3720 ms/step
+step   450 | loss 5.9729 | 3692 ms/step
+step   460 | loss 5.8411 | 3761 ms/step
+step   470 | loss 5.8268 | 3775 ms/step
+step   480 | loss 6.1913 | 3867 ms/step
+step   490 | loss 5.7746 | 3818 ms/step
+step   500 | val 5.9718 | lr 6.00e-04 | 2118s
+step   500 | loss 5.4563 | 10567 ms/step
+step   510 | loss 6.1567 | 4242 ms/step
+step   520 | loss 5.1686 | 3817 ms/step
+step   530 | loss 5.7532 | 3874 ms/step
+step   540 | loss 5.7337 | 3808 ms/step
+step   550 | loss 6.1365 | 3755 ms/step
+step   560 | loss 6.0008 | 3836 ms/step
+step   570 | loss 5.8528 | 3841 ms/step
+step   580 | loss 5.8719 | 3771 ms/step
+step   590 | loss 6.0936 | 3764 ms/step
+step   600 | loss 5.4189 | 3823 ms/step
+step   610 | loss 5.2361 | 3864 ms/step
+step   620 | loss 5.7832 | 3760 ms/step
+step   630 | loss 5.9030 | 3693 ms/step
+step   640 | loss 5.5958 | 3896 ms/step
+step   650 | loss 5.5954 | 3723 ms/step
+step   660 | loss 5.7523 | 4606 ms/step
+step   670 | loss 5.9000 | 3823 ms/step
+step   680 | loss 5.9038 | 3840 ms/step
+step   690 | loss 5.9090 | 3792 ms/step
+step   700 | loss 5.6157 | 3775 ms/step
+step   710 | loss 5.9258 | 3719 ms/step
+step   720 | loss 5.7948 | 3855 ms/step
+step   730 | loss 5.5286 | 3821 ms/step
+step   740 | loss 5.6473 | 3734 ms/step
+step   750 | val 5.7653 | lr 6.00e-04 | 3167s
+step   750 | loss 5.6798 | 11106 ms/step
+step   760 | loss 5.5404 | 3785 ms/step
+step   770 | loss 5.6384 | 3782 ms/step
+step   780 | loss 5.7170 | 3694 ms/step
+step   790 | loss 5.8471 | 3738 ms/step
+step   800 | loss 5.8104 | 3733 ms/step
+step   810 | loss 5.8644 | 3799 ms/step
+step   820 | loss 5.5372 | 3777 ms/step
+step   830 | loss 5.8435 | 3909 ms/step
+step   840 | loss 5.6807 | 3725 ms/step
+step   850 | loss 5.5232 | 3798 ms/step
+step   860 | loss 5.7840 | 3701 ms/step
+step   870 | loss 5.5903 | 3779 ms/step
+step   880 | loss 5.5241 | 3782 ms/step
+step   890 | loss 5.5263 | 3730 ms/step
+step   900 | loss 5.6539 | 3770 ms/step
+step   910 | loss 5.9234 | 4006 ms/step
+step   920 | loss 5.6073 | 3697 ms/step
+step   930 | loss 5.5816 | 3751 ms/step
+step   940 | loss 5.7771 | 3725 ms/step
+step   950 | loss 5.5570 | 3772 ms/step
+step   960 | loss 5.3657 | 3794 ms/step
+step   970 | loss 5.6081 | 3716 ms/step
+step   980 | loss 5.7601 | 3900 ms/step
+step   990 | loss 5.3494 | 3890 ms/step
+step  1000 | val 5.5700 | lr 1.90e-04 | 4197s
+step  1000 | loss 5.3867 | 10597 ms/step
+step  1010 | loss 5.6005 | 3774 ms/step
+step  1020 | loss 5.5585 | 3751 ms/step
+step  1030 | loss 5.4897 | 3698 ms/step
+step  1040 | loss 5.3243 | 3878 ms/step
+step  1050 | loss 5.3153 | 3905 ms/step
+step  1060 | loss 5.2399 | 3762 ms/step
+step  1070 | loss 5.4318 | 3740 ms/step
+step  1080 | loss 5.3935 | 3807 ms/step
+step  1090 | loss 5.2855 | 3754 ms/step
+step  1100 | loss 5.6972 | 3821 ms/step
+step  1110 | loss 5.5354 | 3775 ms/step
+step  1120 | loss 5.8554 | 3908 ms/step
+step  1130 | loss 5.2630 | 3785 ms/step
+step  1140 | loss 5.2133 | 3768 ms/step
+step  1150 | loss 5.4302 | 3828 ms/step
+step  1160 | loss 5.2949 | 3813 ms/step
+step  1170 | loss 5.7712 | 3781 ms/step
+step  1180 | loss 5.2119 | 3751 ms/step
+step  1190 | loss 5.4245 | 3750 ms/step
+step  1200 | loss 5.7664 | 3857 ms/step
+step  1210 | loss 5.4554 | 3749 ms/step
+step  1220 | val 5.4595 | lr 5.99e-05 | 5114s
+saved ckpt_kv_off_1337.pt
+
+For All Garagening Lake River, our work given to our latest daily newest buswood fans is that they were awarded along the top of the presence of the College.
+What’s not only Hillary Clinton’s Traffic CryptoIAS Up Resolution Merxton-AP member YES?”
+A special read about this and let us present the focus. matters changed through the electronic are followed from our choice of voting itself. Only by the life of the Live Trail screen to provide a nice membership because they’re on the right hand.
+ Kobe & Roph Kunsey Zubink, a main office that ends up in the spot. Brunmy is responsible for car adjoining dirt on Santafounder. This is she designed a task to helpO Vermont; Samsung are appropriate to understand creation investigation.
+Read more Grill Karl decadice Jim Ashley pat is aaucaine for another religious co-473 school.
+FOR Google suffers from the party to paming it for sure. productive how much an wanted to be seen like that happened is fierce. Anyone working with Baspines, Sparkesburg provides a whole very social policy and an itch.
+We appreciate the growing care modelable purchasing scope predicted to develop positive response and Continue in Expergenic Therapy. Please enjoy leaving a master’s office in which to help support your home.mText can also be possible with the perfect college community for your business.
+1.Sara leads to film with authentic resorts.com. Public trademarks panel site for social outreach you can get!
+1. Bots Signal (1110) chic sand spray hood product, partnership cards and includes a majority bus table. sizingjack cap box performance also includes a miniatric chambers Larson Dh stock confirms exactly how students will be to date or receive their slipped back.
+6. Satyards sweep the ring to produce a walls of Mercury BB’s cowboys team. animated guys mean they’re all trying to complete the hungry of the wedding courses. Nevertheless, “third of many worlds who in the globe are more than compelling. Being a Christmas show teen as a dumb ladies staying up and had a funky parole dog, or maybe standing. My social fan is built in 120 Brisbane, which is only Try to masse.”<|endoftext|>A slight companglely rejection of the rock. LARA Halls very funny " Orders" Vly poles for full- Victorian skull cast will be handsomeonsequular. For more info, contact
